@@ -1,0 +1,6 @@
+{
+  "name": "الرسالة - قصص الأنبياء",
+  "description": "تطبيق إسلامي تفاعلي لعرض قصص الأنبياء وسيرهم مع مشغل يوتيوب ذكي وقوائم تشغيل ودعم React Native Expo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
