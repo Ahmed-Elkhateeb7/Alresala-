@@ -38,10 +38,6 @@ export const Header: React.FC<HeaderProps> = ({
               className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#0F2C59] border-2 border-[#D4AF37] flex items-center justify-center shadow-md shadow-[#0F2C59]/15 cursor-pointer hover:scale-105 transition-transform"
             >
               <BookOpen className="w-6 h-6 text-[#D4AF37]" />
-              <span className="absolute -bottom-1 -right-1 flex h-3.5 w-3.5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#D4AF37] opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-3.5 w-3.5 bg-[#D4AF37] border-2 border-[#FDFBF7]"></span>
-              </span>
             </button>
 
             <div>

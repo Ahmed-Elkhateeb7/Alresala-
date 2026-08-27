@@ -9,9 +9,10 @@ import { AddStoryModal } from './components/AddStoryModal';
 import { ExpoCodeModal } from './components/ExpoCodeModal';
 import { RemoteConfigBar } from './components/RemoteConfigBar';
 import { AdminAuthModal } from './components/AdminAuthModal';
+import { DeleteConfirmModal } from './components/DeleteConfirmModal';
 import { BookOpen, Sparkles, AlertCircle, Loader2, Lock, ShieldCheck } from 'lucide-react';
 
-const STORAGE_KEY_STORIES = 'al_risalah_stories_v2';
+const STORAGE_KEY_STORIES = 'al_risalah_stories_v3';
 const STORAGE_KEY_REMOTE_URL = 'al_risalah_remote_url_v2';
 const STORAGE_KEY_ADMIN = 'al_risalah_admin_unlocked_v2';
 
@@ -22,15 +23,30 @@ export default function App() {
       if (saved) {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed) && parsed.length > 0) {
-          // Clean out unwanted stories
-          const filtered = parsed.filter(
-            (s: StoryItem) =>
-              !s.title.includes('اذكار') &&
-              !s.title.includes('أذكار') &&
-              !s.title.includes('يوسف') &&
-              !s.title.includes('سلسلة قصص القرآن')
-          );
-          if (filtered.length > 0) return filtered;
+          // Clean out unwanted stories and any old/top duplicates of Ghazawat
+          const cleaned: StoryItem[] = [];
+          for (const s of parsed) {
+            if (
+              s.title.includes('اذكار') ||
+              s.title.includes('أذكار') ||
+              s.title.includes('يوسف') ||
+              s.title.includes('سلسلة قصص القرآن') ||
+              s.title.includes('غزوات') || // remove top/old duplicate
+              s.url.includes('PLJhbv7gTwMAuONwbjvd8dn_BSAamN_IYO')
+            ) {
+              continue;
+            }
+            cleaned.push(s);
+          }
+          
+          // Ensure all standard fallback stories (including Ghazawat series at bottom) are included once
+          for (const fallback of FALLBACK_STORIES) {
+            if (!cleaned.some(s => s.id === fallback.id || s.title === fallback.title || s.url === fallback.url)) {
+              cleaned.push(fallback);
+            }
+          }
+
+          if (cleaned.length > 0) return cleaned;
         }
       }
     } catch {
@@ -62,6 +78,7 @@ export default function App() {
   const [isAddModalOpen, setIsAddModalOpen] = useState<boolean>(false);
   const [isExpoModalOpen, setIsExpoModalOpen] = useState<boolean>(false);
   const [isAdminAuthModalOpen, setIsAdminAuthModalOpen] = useState<boolean>(false);
+  const [storyToDelete, setStoryToDelete] = useState<StoryItem | null>(null);
   const [pendingAdminAction, setPendingAdminAction] = useState<'add' | 'expo' | 'config' | null>(null);
 
   // Persistence
@@ -174,6 +191,15 @@ export default function App() {
     setStories((prev) => [newStory, ...prev]);
   };
 
+  const handleConfirmDelete = () => {
+    if (!storyToDelete) return;
+    setStories((prev) => prev.filter((item) => item.id !== storyToDelete.id));
+    if (activeStory && activeStory.id === storyToDelete.id) {
+      setActiveStory(null);
+    }
+    setStoryToDelete(null);
+  };
+
   const requireAdmin = (action: 'add' | 'expo' | 'config') => {
     if (isAdminUnlocked) {
       if (action === 'add') setIsAddModalOpen(true);
@@ -201,8 +227,12 @@ export default function App() {
     new Set([...DEFAULT_CATEGORIES, ...stories.map((s) => s.category)])
   );
 
-  // Filtered stories
-  const filteredStories = stories.filter((item) => {
+  // Filtered stories (with strict deduplication)
+  const filteredStories = stories.filter((item, index, self) => {
+    // Keep only the first occurrence by ID or identical URL
+    const isUnique = self.findIndex((s) => s.id === item.id || (s.url && s.url === item.url)) === index;
+    if (!isUnique) return false;
+
     const matchesSearch =
       item.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
       (item.description && item.description.toLowerCase().includes(searchQuery.toLowerCase()));
@@ -217,13 +247,23 @@ export default function App() {
   // If in-app player is active, show the smart player screen
   if (activeStory) {
     return (
-      <InAppPlayer
-        story={activeStory}
-        allStories={stories}
-        onBack={() => setActiveStory(null)}
-        onSelectStory={(s) => setActiveStory(s)}
-        onToggleFavorite={(id) => handleToggleFavorite(id)}
-      />
+      <>
+        <InAppPlayer
+          story={activeStory}
+          allStories={stories}
+          isAdminUnlocked={isAdminUnlocked}
+          onBack={() => setActiveStory(null)}
+          onSelectStory={(s) => setActiveStory(s)}
+          onToggleFavorite={(id) => handleToggleFavorite(id)}
+          onDeleteStory={(story) => setStoryToDelete(story)}
+        />
+        <DeleteConfirmModal
+          isOpen={Boolean(storyToDelete)}
+          story={storyToDelete}
+          onClose={() => setStoryToDelete(null)}
+          onConfirm={handleConfirmDelete}
+        />
+      </>
     );
   }
 
@@ -318,22 +358,42 @@ export default function App() {
               <StoryCard
                 key={story.id}
                 story={story}
+                isAdminUnlocked={isAdminUnlocked}
                 onSelect={(s) => setActiveStory(s)}
                 onToggleFavorite={handleToggleFavorite}
+                onDelete={(s) => setStoryToDelete(s)}
               />
             ))}
           </div>
         ) : (
           <div className="bg-white border border-[#EADFC7] rounded-2xl p-10 text-center space-y-3 shadow-xs">
-            <div className="w-12 h-12 rounded-full bg-[#FAF5E8] border border-[#EADFC7] flex items-center justify-center mx-auto text-[#D4AF37]">
-              <BookOpen className="w-6 h-6" />
-            </div>
-            <h3 className="text-base font-bold text-[#0F2C59]">
-              لم يتم العثور على محتوى مطابق
-            </h3>
-            <p className="text-xs text-[#0F2C59]/60 max-w-sm mx-auto">
-              جرب تغيير كلمات البحث أو اختيار تصنيف آخر.
-            </p>
+            {selectedCategory === 'المفضلة' ? (
+              <>
+                <div className="w-12 h-12 rounded-full bg-red-50 border border-red-200 flex items-center justify-center mx-auto text-red-500">
+                  <svg className="w-6 h-6 fill-red-500 text-red-500" viewBox="0 0 24 24">
+                    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+                  </svg>
+                </div>
+                <h3 className="text-base font-bold text-[#0F2C59] font-arabic-calligraphy">
+                  قائمة المفضلة فارغة حالياً
+                </h3>
+                <p className="text-xs text-[#0F2C59]/60 max-w-sm mx-auto">
+                  يمكنك إضافة أي قصة أو قائمة تشغيل إلى مفضلتك عبر النقر على رمز القلب ❤️ الموجود في أعلى بطاقة كل قصة.
+                </p>
+              </>
+            ) : (
+              <>
+                <div className="w-12 h-12 rounded-full bg-[#FAF5E8] border border-[#EADFC7] flex items-center justify-center mx-auto text-[#D4AF37]">
+                  <BookOpen className="w-6 h-6" />
+                </div>
+                <h3 className="text-base font-bold text-[#0F2C59]">
+                  لم يتم العثور على محتوى مطابق
+                </h3>
+                <p className="text-xs text-[#0F2C59]/60 max-w-sm mx-auto">
+                  جرب تغيير كلمات البحث أو اختيار تصنيف آخر.
+                </p>
+              </>
+            )}
             <div className="pt-2 flex items-center justify-center gap-2">
               <button
                 onClick={() => {
@@ -342,7 +402,7 @@ export default function App() {
                 }}
                 className="px-4 py-2 text-xs font-bold text-[#0F2C59] bg-[#FAF7F0] border border-[#EADFC7] hover:border-[#D4AF37] rounded-xl transition-colors cursor-pointer"
               >
-                عرض كافة القصص
+                تصفح كافة المحتويات
               </button>
               {isAdminUnlocked && (
                 <button
@@ -398,6 +458,13 @@ export default function App() {
           setPendingAdminAction(null);
         }}
         onSuccess={handleAdminSuccess}
+      />
+
+      <DeleteConfirmModal
+        isOpen={Boolean(storyToDelete)}
+        story={storyToDelete}
+        onClose={() => setStoryToDelete(null)}
+        onConfirm={handleConfirmDelete}
       />
 
     </div>

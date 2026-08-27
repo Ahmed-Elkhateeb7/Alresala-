@@ -8,7 +8,7 @@ export const FALLBACK_STORIES: StoryItem[] = [
     icon: "book-open",
     url: "https://youtu.be/cJljsPJiqiI",
     description: "السيرة العطرة لخاتم الأنبياء والمرسلين نبينا محمد صلى الله عليه وسلم، من المولد الشريف حتى وفاته.",
-    isFavorite: true,
+    isFavorite: false,
   },
   {
     id: "2",
@@ -17,7 +17,16 @@ export const FALLBACK_STORIES: StoryItem[] = [
     icon: "play-circle",
     url: "https://youtube.com/playlist?list=PLsabgwJDKALr2-EPjszQZ3eTQQ1yl81ui",
     description: "سلسلة شاملة ومرئية تحكي قصص الأنبياء عليهم السلام كما وردت في القرآن الكريم والحديث الشريف.",
-    isFavorite: true,
+    isFavorite: false,
+  },
+  {
+    id: "4",
+    title: "مسلسل كرتون غزوات الرسول ﷺ",
+    category: "قوائم تشغيل",
+    icon: "play-circle",
+    url: "https://youtube.com/playlist?list=PLJhbv7gTwMAuONwbjvd8dn_BSAamN_IYO",
+    description: "المسلسل الكرتوني التاريخي الرائع الذي يروي كافة غزوات النبي ﷺ وأحداثها الخالدة بالترتيب في 30 حلقة شيقة وممتعة.",
+    isFavorite: false,
   },
   {
     id: "3",

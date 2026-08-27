@@ -1,18 +1,22 @@
 import React from 'react';
 import { StoryItem } from '../types';
 import { parseYouTubeUrl } from '../utils/youtube';
-import { Play, BookOpen, Star, Film, Sparkles, Scroll, Heart, ExternalLink } from 'lucide-react';
+import { Play, BookOpen, Star, Film, Sparkles, Scroll, Heart, Trash2 } from 'lucide-react';
 
 interface StoryCardProps {
   story: StoryItem;
+  isAdminUnlocked?: boolean;
   onSelect: (story: StoryItem) => void;
   onToggleFavorite: (id: string, e: React.MouseEvent) => void;
+  onDelete?: (story: StoryItem, e: React.MouseEvent) => void;
 }
 
 export const StoryCard: React.FC<StoryCardProps> = ({
   story,
+  isAdminUnlocked = false,
   onSelect,
   onToggleFavorite,
+  onDelete,
 }) => {
   const parsed = parseYouTubeUrl(story.url);
   const isPlaylist = parsed.type === 'playlist';
@@ -46,7 +50,7 @@ export const StoryCard: React.FC<StoryCardProps> = ({
       <div className="absolute top-0 right-0 w-8 h-8 bg-gradient-to-bl from-[#D4AF37]/20 to-transparent rounded-bl-2xl pointer-events-none" />
 
       <div>
-        {/* Top bar: Category + Favorite button */}
+        {/* Top bar: Category + Action buttons */}
         <div className="flex items-center justify-between gap-2 mb-3">
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-lg bg-[#FAF5E8] text-[#8C6B16] border border-[#EADFC7]">
@@ -66,17 +70,34 @@ export const StoryCard: React.FC<StoryCardProps> = ({
             )}
           </div>
 
-          <button
-            onClick={(e) => onToggleFavorite(story.id, e)}
-            title={story.isFavorite ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة'}
-            className="p-1.5 rounded-full text-[#0F2C59]/40 hover:text-red-500 hover:bg-red-50 transition-colors cursor-pointer"
-          >
-            <Heart
-              className={`w-4 h-4 transition-transform active:scale-125 ${
-                story.isFavorite ? 'fill-red-500 text-red-500' : ''
-              }`}
-            />
-          </button>
+          <div className="flex items-center gap-1">
+            {/* Delete button (only for Admin) */}
+            {isAdminUnlocked && (
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  onDelete?.(story, e);
+                }}
+                title="حذف العنصر (صلاحيات المسؤول)"
+                className="p-1.5 rounded-full text-red-500 hover:text-red-700 bg-red-50 hover:bg-red-100 border border-red-200 transition-all cursor-pointer shadow-xs active:scale-95"
+              >
+                <Trash2 className="w-3.5 h-3.5" />
+              </button>
+            )}
+
+            <button
+              onClick={(e) => onToggleFavorite(story.id, e)}
+              title={story.isFavorite ? 'إزالة من المفضلة' : 'إضافة إلى المفضلة'}
+              className="p-1.5 rounded-full text-[#0F2C59]/40 hover:text-red-500 hover:bg-red-50 transition-colors cursor-pointer"
+            >
+              <Heart
+                className={`w-4 h-4 transition-transform active:scale-125 ${
+                  story.isFavorite ? 'fill-red-500 text-red-500' : ''
+                }`}
+              />
+            </button>
+          </div>
         </div>
 
         {/* Title */}
