@@ -709,5 +709,539 @@ export const PRELOADED_PLAYLIST_EPISODES: Record<string, PlaylistEpisode[]> = {
       "title": "حنين - موقع بنين و بنات من إسلام ويب",
       "thumbnail": "https://img.youtube.com/vi/McbThoLqgaY/hqdefault.jpg"
     }
-  ]
+  ],
+  "PL1i_D1Vw3d5PrPubon8D1z9Cl3Hl8jJsX": [
+    {
+      "id": "exqxpd33s1Q",
+      "title": "تعلم التجويد بطريقة عملية مبسطة ( 1 ) ❤️ _ دورة ( تعلم التجويد ) _ مهمة لكل مسلم _ م علاء حامد",
+      "thumbnail": "https://img.youtube.com/vi/exqxpd33s1Q/hqdefault.jpg"
+    },
+    {
+      "id": "mgKuf7JMYQg",
+      "title": "تعلم التجويد بطريقة عملية مبسطة ( 2 ) ❤️ _ دورة ( تعلم التجويد ) _ مهمة لكل مسلم _ م علاء حامد",
+      "thumbnail": "https://img.youtube.com/vi/mgKuf7JMYQg/hqdefault.jpg"
+    },
+    {
+      "id": "P9gOC0jKqpU",
+      "title": "تعلم التجويد بطريقة عملية مبسطة ( 3 ) ❤️ _ دورة ( تعلم التجويد ) _ مهمة لكل مسلم _ م علاء حامد",
+      "thumbnail": "https://img.youtube.com/vi/P9gOC0jKqpU/hqdefault.jpg"
+    },
+    {
+      "id": "VKxwdOPBLt4",
+      "title": "تعلم التجويد بطريقة عملية مبسطة ( 4 ) ❤️ _ دورة ( تعلم التجويد ) _ مهمة لكل مسلم _ م علاء حامد",
+      "thumbnail": "https://img.youtube.com/vi/VKxwdOPBLt4/hqdefault.jpg"
+    },
+    {
+      "id": "hp-GlZQhBEk",
+      "title": "تعلم التجويد بطريقة عملية مبسطة ( 5 ) ❤️ _ دورة ( تعلم التجويد ) _ مهمة لكل مسلم _ م علاء حامد",
+      "thumbnail": "https://img.youtube.com/vi/hp-GlZQhBEk/hqdefault.jpg"
+    },
+    {
+      "id": "Th6uDpvHxrQ",
+      "title": "تعلم التجويد بطريقة عملية مبسطة ( 6 ) ❤️ _ الدرس الأخير في دورة ( تعلم التجويد ) _ م علاء حامد",
+      "thumbnail": "https://img.youtube.com/vi/Th6uDpvHxrQ/hqdefault.jpg"
+    }
+  ],
+  "PLNkRL91lIUjsMu_i57ivb2lgN-Y2uutC_": [
+    {
+        "id": "t0i9OKdmGj8",
+        "title": "سورة الفاتحة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/t0i9OKdmGj8/hqdefault.jpg"
+    },
+    {
+        "id": "enefZJLYprE",
+        "title": "سورة البقرة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/enefZJLYprE/hqdefault.jpg"
+    },
+    {
+        "id": "xvFWLPwIpGQ",
+        "title": "سورة آل عمران - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/xvFWLPwIpGQ/hqdefault.jpg"
+    },
+    {
+        "id": "4l8au17JOEM",
+        "title": "سورة النساء - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/4l8au17JOEM/hqdefault.jpg"
+    },
+    {
+        "id": "APUD2gnYv5E",
+        "title": "سورة المائدة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/APUD2gnYv5E/hqdefault.jpg"
+    },
+    {
+        "id": "8-7q99FMxhM",
+        "title": "سورة الأنعام - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/8-7q99FMxhM/hqdefault.jpg"
+    },
+    {
+        "id": "3jzGw99qAZo",
+        "title": "سورة الأعراف - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/3jzGw99qAZo/hqdefault.jpg"
+    },
+    {
+        "id": "hSED1Hv_tDA",
+        "title": "سورة الأنفال - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/hSED1Hv_tDA/hqdefault.jpg"
+    },
+    {
+        "id": "htHpTYApEGg",
+        "title": "سورة التوبة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/htHpTYApEGg/hqdefault.jpg"
+    },
+    {
+        "id": "_xDx8wsxNq4",
+        "title": "سورة يونس - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/_xDx8wsxNq4/hqdefault.jpg"
+    },
+    {
+        "id": "OlB6rD7W8wA",
+        "title": "سورة هود - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/OlB6rD7W8wA/hqdefault.jpg"
+    },
+    {
+        "id": "lyYMs0kPtQo",
+        "title": "سورة يوسف - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/lyYMs0kPtQo/hqdefault.jpg"
+    },
+    {
+        "id": "LxIrg7c8EF8",
+        "title": "سورة الرعد - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/LxIrg7c8EF8/hqdefault.jpg"
+    },
+    {
+        "id": "4pewPG-AkTA",
+        "title": "سورة إبراهيم - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/4pewPG-AkTA/hqdefault.jpg"
+    },
+    {
+        "id": "PsCSYHTeEjE",
+        "title": "سورة الحجر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/PsCSYHTeEjE/hqdefault.jpg"
+    },
+    {
+        "id": "RpRTnoCKztk",
+        "title": "سورة النحل - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/RpRTnoCKztk/hqdefault.jpg"
+    },
+    {
+        "id": "hQlu5Z2ts7I",
+        "title": "سورة الإسراء - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/hQlu5Z2ts7I/hqdefault.jpg"
+    },
+    {
+        "id": "q2CxLRCq6Ss",
+        "title": "سورة الكهف - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/q2CxLRCq6Ss/hqdefault.jpg"
+    },
+    {
+        "id": "FGz8EBLP9rc",
+        "title": "سورة مريم - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/FGz8EBLP9rc/hqdefault.jpg"
+    },
+    {
+        "id": "4Ua2sQ32Uf4",
+        "title": "سورة طه - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/4Ua2sQ32Uf4/hqdefault.jpg"
+    },
+    {
+        "id": "I_MT0r3D4YY",
+        "title": "سورة الأنبياء - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/I_MT0r3D4YY/hqdefault.jpg"
+    },
+    {
+        "id": "aTDdtQDjg6o",
+        "title": "سورة الحج - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/aTDdtQDjg6o/hqdefault.jpg"
+    },
+    {
+        "id": "LXjWdTRfxbU",
+        "title": "سورة المؤمنون - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/LXjWdTRfxbU/hqdefault.jpg"
+    },
+    {
+        "id": "lLuf8SYAQnY",
+        "title": "سورة النور - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/lLuf8SYAQnY/hqdefault.jpg"
+    },
+    {
+        "id": "AKPoUTNLuAM",
+        "title": "سورة الفرقان - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/AKPoUTNLuAM/hqdefault.jpg"
+    },
+    {
+        "id": "RbP0I2tTdok",
+        "title": "سورة الشعراء - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/RbP0I2tTdok/hqdefault.jpg"
+    },
+    {
+        "id": "TRJPMqE2pog",
+        "title": "سورة النمل - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/TRJPMqE2pog/hqdefault.jpg"
+    },
+    {
+        "id": "18Q2V6Fdtf0",
+        "title": "سورة القصص - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/18Q2V6Fdtf0/hqdefault.jpg"
+    },
+    {
+        "id": "aEIJCTjO-lc",
+        "title": "سورة العنكبوت - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/aEIJCTjO-lc/hqdefault.jpg"
+    },
+    {
+        "id": "Zm1y8L8RarU",
+        "title": "سورة الروم - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/Zm1y8L8RarU/hqdefault.jpg"
+    },
+    {
+        "id": "w_9-3SfvMF0",
+        "title": "سورة لقمان - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/w_9-3SfvMF0/hqdefault.jpg"
+    },
+    {
+        "id": "3jLst9jy1lA",
+        "title": "سورة السجدة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/3jLst9jy1lA/hqdefault.jpg"
+    },
+    {
+        "id": "PGslb1Fm80Q",
+        "title": "سورة الأحزاب - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/PGslb1Fm80Q/hqdefault.jpg"
+    },
+    {
+        "id": "tkIhxYLykTA",
+        "title": "سورة سبأ - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/tkIhxYLykTA/hqdefault.jpg"
+    },
+    {
+        "id": "XLoNS-WjodQ",
+        "title": "سورة فاطر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/XLoNS-WjodQ/hqdefault.jpg"
+    },
+    {
+        "id": "oMXzKE2f7C8",
+        "title": "سورة يس - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/oMXzKE2f7C8/hqdefault.jpg"
+    },
+    {
+        "id": "N0cYt1P_39w",
+        "title": "سورة الصافات - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/N0cYt1P_39w/hqdefault.jpg"
+    },
+    {
+        "id": "1cefkh7dR5o",
+        "title": "سورة ص - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/1cefkh7dR5o/hqdefault.jpg"
+    },
+    {
+        "id": "vhGlrkBmDmc",
+        "title": "سورة الزمر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/vhGlrkBmDmc/hqdefault.jpg"
+    },
+    {
+        "id": "Ezi4kI-37Jc",
+        "title": "سورة غافر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/Ezi4kI-37Jc/hqdefault.jpg"
+    },
+    {
+        "id": "Pbyui4T0Gnw",
+        "title": "سورة فصلت - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/Pbyui4T0Gnw/hqdefault.jpg"
+    },
+    {
+        "id": "MWJVoFzfO1I",
+        "title": "سورة الشورى - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/MWJVoFzfO1I/hqdefault.jpg"
+    },
+    {
+        "id": "qLlf4DnaS4E",
+        "title": "سورة الزخرف - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/qLlf4DnaS4E/hqdefault.jpg"
+    },
+    {
+        "id": "kDtY3OR_ZO0",
+        "title": "سورة الدخان - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/kDtY3OR_ZO0/hqdefault.jpg"
+    },
+    {
+        "id": "Nqj6stpi12A",
+        "title": "سورة الجاثية - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/Nqj6stpi12A/hqdefault.jpg"
+    },
+    {
+        "id": "-vH_Y8yZIjk",
+        "title": "سورة الأحقاف - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/-vH_Y8yZIjk/hqdefault.jpg"
+    },
+    {
+        "id": "cgc688I3FgQ",
+        "title": "سورة محمد - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/cgc688I3FgQ/hqdefault.jpg"
+    },
+    {
+        "id": "z1zvVht1ItE",
+        "title": "سورة الفتح - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/z1zvVht1ItE/hqdefault.jpg"
+    },
+    {
+        "id": "9-MFOn0xq94",
+        "title": "سورة الحجرات - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/9-MFOn0xq94/hqdefault.jpg"
+    },
+    {
+        "id": "Jlq4oWSqzB0",
+        "title": "سورة ق - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/Jlq4oWSqzB0/hqdefault.jpg"
+    },
+    {
+        "id": "wnLB2rt_hcU",
+        "title": "سورة الذاريات - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/wnLB2rt_hcU/hqdefault.jpg"
+    },
+    {
+        "id": "LtbyprvLXeU",
+        "title": "سورة الطور - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/LtbyprvLXeU/hqdefault.jpg"
+    },
+    {
+        "id": "-Jy_6QlZk0g",
+        "title": "سورة النجم - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/-Jy_6QlZk0g/hqdefault.jpg"
+    },
+    {
+        "id": "nH20ZRpU8X0",
+        "title": "سورة القمر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/nH20ZRpU8X0/hqdefault.jpg"
+    },
+    {
+        "id": "8zlQmUUXR_c",
+        "title": "سورة الرحمن - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/8zlQmUUXR_c/hqdefault.jpg"
+    },
+    {
+        "id": "UjzYArHIdk8",
+        "title": "سورة الواقعة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/UjzYArHIdk8/hqdefault.jpg"
+    },
+    {
+        "id": "ckIPE0DFmUs",
+        "title": "سورة الحديد - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/ckIPE0DFmUs/hqdefault.jpg"
+    },
+    {
+        "id": "q_s4M4vGJwM",
+        "title": "سورة المجادلة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/q_s4M4vGJwM/hqdefault.jpg"
+    },
+    {
+        "id": "wQwCmuhhLMo",
+        "title": "سورة الحشر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/wQwCmuhhLMo/hqdefault.jpg"
+    },
+    {
+        "id": "aXAacOg_gOc",
+        "title": "سورة الممتحنة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/aXAacOg_gOc/hqdefault.jpg"
+    },
+    {
+        "id": "IEjYCVFzSwY",
+        "title": "سورة الصف - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/IEjYCVFzSwY/hqdefault.jpg"
+    },
+    {
+        "id": "hXyN01B18ZA",
+        "title": "سورة الجمعة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/hXyN01B18ZA/hqdefault.jpg"
+    },
+    {
+        "id": "8o-MTyrjZNw",
+        "title": "سورة المنافقون - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/8o-MTyrjZNw/hqdefault.jpg"
+    },
+    {
+        "id": "18UqSrtlVaQ",
+        "title": "سورة التغابن - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/18UqSrtlVaQ/hqdefault.jpg"
+    },
+    {
+        "id": "_WsBrxbCORA",
+        "title": "سورة الطلاق - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/_WsBrxbCORA/hqdefault.jpg"
+    },
+    {
+        "id": "lccMS_rdKD0",
+        "title": "سورة التحريم - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/lccMS_rdKD0/hqdefault.jpg"
+    },
+    {
+        "id": "5e3mR2m2mIM",
+        "title": "سورة الملك - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/5e3mR2m2mIM/hqdefault.jpg"
+    },
+    {
+        "id": "peRf06tL8PQ",
+        "title": "سورة القلم - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/peRf06tL8PQ/hqdefault.jpg"
+    },
+    {
+        "id": "UUe5nYxHpOA",
+        "title": "سورة الحاقة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/UUe5nYxHpOA/hqdefault.jpg"
+    },
+    {
+        "id": "PB4uA9KgGCs",
+        "title": "سورة المعارج - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/PB4uA9KgGCs/hqdefault.jpg"
+    },
+    {
+        "id": "8sWFV5Wu5qc",
+        "title": "سورة نوح - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/8sWFV5Wu5qc/hqdefault.jpg"
+    },
+    {
+        "id": "A8zUmmxTo1U",
+        "title": "سورة الجن - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/A8zUmmxTo1U/hqdefault.jpg"
+    },
+    {
+        "id": "_SW9ywITFVE",
+        "title": "سورة المزمل - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/_SW9ywITFVE/hqdefault.jpg"
+    },
+    {
+        "id": "gG9MEf2eAZo",
+        "title": "سورة المدثر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/gG9MEf2eAZo/hqdefault.jpg"
+    },
+    {
+        "id": "MrTRnuzmBIU",
+        "title": "سورة القيامة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/MrTRnuzmBIU/hqdefault.jpg"
+    },
+    {
+        "id": "YpNoWWFbEKo",
+        "title": "سورة الإنسان - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/YpNoWWFbEKo/hqdefault.jpg"
+    },
+    {
+        "id": "h3zfbloPOPg",
+        "title": "سورة المرسلات - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/h3zfbloPOPg/hqdefault.jpg"
+    },
+    {
+        "id": "00GMQlK3jEo",
+        "title": "سورة النبأ - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/00GMQlK3jEo/hqdefault.jpg"
+    },
+    {
+        "id": "JAd3KS-m6Qc",
+        "title": "سورة النازعات - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/JAd3KS-m6Qc/hqdefault.jpg"
+    },
+    {
+        "id": "vCF4DKlvF4Q",
+        "title": "سورة عبس - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/vCF4DKlvF4Q/hqdefault.jpg"
+    },
+    {
+        "id": "UpN-3U84gtg",
+        "title": "سورة التكوير - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/UpN-3U84gtg/hqdefault.jpg"
+    },
+    {
+        "id": "hqMghEjcsHQ",
+        "title": "سورة الانفطار - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/hqMghEjcsHQ/hqdefault.jpg"
+    },
+    {
+        "id": "yHbZZ05VliE",
+        "title": "سورة المطففين - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/yHbZZ05VliE/hqdefault.jpg"
+    },
+    {
+        "id": "Xpp8Jh1OO-o",
+        "title": "سورة الانشقاق - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/Xpp8Jh1OO-o/hqdefault.jpg"
+    },
+    {
+        "id": "uCeFEDYTTCA",
+        "title": "سورة البروج - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/uCeFEDYTTCA/hqdefault.jpg"
+    },
+    {
+        "id": "P3luj8bMGVg",
+        "title": "سورة الطارق - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/P3luj8bMGVg/hqdefault.jpg"
+    },
+    {
+        "id": "tTtJs2_hIQM",
+        "title": "سورة الأعلى - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/tTtJs2_hIQM/hqdefault.jpg"
+    },
+    {
+        "id": "DrLK7tgP170",
+        "title": "سورة الغاشية - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/DrLK7tgP170/hqdefault.jpg"
+    },
+    {
+        "id": "CsNQjvBPAKo",
+        "title": "سورة الفجر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/CsNQjvBPAKo/hqdefault.jpg"
+    },
+    {
+        "id": "gj7RdvhYmn8",
+        "title": "سورة البلد - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/gj7RdvhYmn8/hqdefault.jpg"
+    },
+    {
+        "id": "D1BBOkz2zwA",
+        "title": "سورة الشمس - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/D1BBOkz2zwA/hqdefault.jpg"
+    },
+    {
+        "id": "PWCIusfx26M",
+        "title": "سورة الليل - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/PWCIusfx26M/hqdefault.jpg"
+    },
+    {
+        "id": "aBLELLmwdq4",
+        "title": "سورة الضحى - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/aBLELLmwdq4/hqdefault.jpg"
+    },
+    {
+        "id": "rgZizGNBQEo",
+        "title": "سورة الشرح - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/rgZizGNBQEo/hqdefault.jpg"
+    },
+    {
+        "id": "EY__ZQDdHPE",
+        "title": "سورة التين - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/EY__ZQDdHPE/hqdefault.jpg"
+    },
+    {
+        "id": "EJqOPfDnZxE",
+        "title": "سورة العلق - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/EJqOPfDnZxE/hqdefault.jpg"
+    },
+    {
+        "id": "p5sOdIoz3Us",
+        "title": "سورة القدر - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/p5sOdIoz3Us/hqdefault.jpg"
+    },
+    {
+        "id": "Qzd41G2H5qs",
+        "title": "سورة البينة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/Qzd41G2H5qs/hqdefault.jpg"
+    },
+    {
+        "id": "UQi0TPRO2Ns",
+        "title": "سورة الزلزلة - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/UQi0TPRO2Ns/hqdefault.jpg"
+    },
+    {
+        "id": "gJ5ODTASB_M",
+        "title": "سورة العاديات - المصحف المجود | الشيخ محمد صديق المنشاوي",
+        "thumbnail": "https://img.youtube.com/vi/gJ5ODTASB_M/hqdefault.jpg"
+    }
+]
 };

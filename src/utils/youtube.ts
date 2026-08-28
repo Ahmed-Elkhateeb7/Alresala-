@@ -1,4 +1,5 @@
 import { ParsedYouTube } from '../types';
+import { PRELOADED_PLAYLIST_EPISODES } from '../data/playlistEpisodes';
 
 /**
  * دالة ذكية لمعالجة وتحديد نوع رابط يوتيوب
@@ -26,12 +27,13 @@ export function parseYouTubeUrl(url: string): ParsedYouTube {
   // إذا كان الرابط مخصصاً لقائمة تشغيل (مثل playlist?list= أو يحتوي على قائمة)
   if (cleanUrl.includes('playlist?list=') || (cleanUrl.includes('youtube.com/playlist') && playlistMatch)) {
     const playlistId = playlistMatch ? playlistMatch[1] : '';
+    const realThumbnail = PRELOADED_PLAYLIST_EPISODES[playlistId]?.[0]?.thumbnail;
     return {
       type: 'playlist',
       id: playlistId,
       // استخدام رابط nocookie المخصص لقوائم التشغيل لتجنب خطأ 153
       embedUrl: `https://www.youtube-nocookie.com/embed/?listType=playlist&list=${playlistId}&autoplay=1&rel=0`,
-      thumbnailUrl: 'https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=600&auto=format&fit=crop&q=80',
+      thumbnailUrl: realThumbnail || 'https://images.unsplash.com/photo-1584551246679-0daf3d275d0f?w=600&auto=format&fit=crop&q=80',
       rawUrl: cleanUrl,
     };
   }

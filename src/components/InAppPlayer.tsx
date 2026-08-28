@@ -231,10 +231,11 @@ export const InAppPlayer: React.FC<InAppPlayerProps> = ({
                         <img 
                           src={ep.thumbnail} 
                           alt={ep.title} 
+                          referrerPolicy="no-referrer"
                           className="w-24 h-16 sm:w-28 sm:h-20 object-cover rounded-lg shadow-sm"
                           onError={(e) => {
                             // Fallback image if thumbnail fails
-                            (e.target as HTMLImageElement).src = 'https://via.placeholder.com/120x90/0D2447/D4AF37?text=Video';
+                            (e.target as HTMLImageElement).src = `https://img.youtube.com/vi/${ep.id}/hqdefault.jpg`;
                           }}
                         />
                         <div className={`absolute inset-0 bg-black/40 flex items-center justify-center transition-opacity rounded-lg ${isActive ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'}`}>
