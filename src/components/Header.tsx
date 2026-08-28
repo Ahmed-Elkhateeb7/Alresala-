@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef } from 'react';
 import { Sparkles, Code2, Plus, RefreshCw, BookOpen, Lock, Unlock, ShieldCheck } from 'lucide-react';
 
 interface HeaderProps {
@@ -22,6 +22,28 @@ export const Header: React.FC<HeaderProps> = ({
   isRefreshing,
   itemCount,
 }) => {
+  const clickCount = useRef(0);
+  const clickTimeout = useRef<NodeJS.Timeout | null>(null);
+
+  const handleBookClick = () => {
+    if (isAdminUnlocked) return;
+    
+    clickCount.current += 1;
+    
+    if (clickTimeout.current) {
+      clearTimeout(clickTimeout.current);
+    }
+
+    if (clickCount.current >= 3) {
+      onOpenAdminAuth();
+      clickCount.current = 0;
+    } else {
+      clickTimeout.current = setTimeout(() => {
+        clickCount.current = 0;
+      }, 1000);
+    }
+  };
+
   return (
     <header className="sticky top-0 z-30 bg-[#FDFBF7]/95 backdrop-blur-md border-b border-[#EADFC7] shadow-sm">
       <div className="max-w-4xl mx-auto px-4 py-3 sm:py-4">
@@ -30,11 +52,7 @@ export const Header: React.FC<HeaderProps> = ({
           {/* Logo & Brand */}
           <div className="flex items-center gap-3">
             <button 
-              onClick={() => {
-                if (!isAdminUnlocked) {
-                  onOpenAdminAuth();
-                }
-              }}
+              onClick={handleBookClick}
               className="relative w-11 h-11 sm:w-12 sm:h-12 rounded-2xl bg-[#0F2C59] border-2 border-[#D4AF37] flex items-center justify-center shadow-md shadow-[#0F2C59]/15 cursor-pointer hover:scale-105 transition-transform"
             >
               <BookOpen className="w-6 h-6 text-[#D4AF37]" />
